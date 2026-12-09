@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Nvidia",
+  "slug": "nvidia",
+  "cat": "cat-policy",
+  "pic": [
+   "photo",
+   "huang.jpg",
+   "Jensen Huang at Stanford, April 2026. Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "50% 30%"
+  ],
+  "title": "Senators press Jensen Huang on where Nvidia's chips end up",
+  "slides": [
+   [
+    "Jensen Huang told US senators on Thursday that he still has \"great confidence\" Nvidia's chips are not being smuggled into China. Several of them made clear they did not believe him.",
+    "It was his first public testimony since November, when he stepped down as Nvidia's chief executive and was reinstated by a unanimous board vote 11 days later."
+   ],
+   [
+    "The Senate Banking Committee questioned Huang for nearly three and a half hours, two days after House investigators had held him for almost 12 hours behind closed doors.",
+    "Sen. Dave McCormick opened with a number. Nvidia's revenue billed to Singapore, he said, had risen from <b>$2 billion to $23 billion</b> in two years. \"I can't imagine that didn't draw your attention.\" He also pressed Huang on Blackwell chips shipped through Malaysia.",
+    "Huang's defence was that Nvidia vets its buyers but loses sight of its chips once they are installed. \"Knowing the end users is a very complicated problem,\" he said. \"We don't have a system that enables that to happen.\" Nvidia will add its new tracking system, Fleet Intelligence, \"wherever we can\", he said.",
+    "He held that line all day. \"We know our customers, and we don't sell to customers who divert or would divert,\" he said."
+   ],
+   [
+    "Much of the hearing turned on Megaspeed, a Singapore company suspected of diverting Nvidia chips, and its former executive Alice Huang. Huang said he did not believe she was a Chinese intelligence asset.",
+    "Sen. Jim Banks asked how Nvidia chips came to train the AI of a satellite linked to China. \"I don't know,\" Huang said, conceding that \"it is possible that old chips are used in certain circumstances.\" He promised to look into it.",
+    "Huang opened by admitting \"serious mistakes in my personal life.\" He told Sen. Cynthia Lummis that Nvidia had begun as \"a video game chips company\" and \"I should have been more careful,\" and told Sen. Bernie Moreno, \"I'm a better CEO going forward than I was before.\"",
+    "Sen. Ruben Gallego was unmoved. \"You sold out your country,\" he told Huang. \"You sold us out just to keep that stock market high.\""
+   ],
+   [
+    "After the hearing, Sen. Elizabeth Warren, who is expected to chair the committee from January, said Huang had \"demonstrably lied to Congress\" and that she would seek a criminal referral. Huang denies lying, and no charges have been filed.",
+    "The inquiry now moves to the government. Commerce Secretary Howard Lutnick, whose department enforces chip export rules, will testify in public on <b>17 December</b>. Senators voted without opposition to subpoena him if he does not appear.",
+    "Nvidia's board has set up a committee of independent directors to investigate reports that Huang was the target of a foreign intelligence effort, and is hiring a chief compliance officer. Attorney General Todd Blanche has said Nvidia is not the target of a criminal investigation."
+   ]
+  ],
+  "why": "Most AI runs on Nvidia chips. If no one can trace where they go, US limits on sales to China are hard to enforce."
+ },
+ {
+  "name": "Encryption",
+  "slug": "encryption",
+  "cat": "cat-safety",
+  "pic": [
+   "logo",
+   "cloudflare.svg",
+   ""
+  ],
+  "title": "US security agencies warn some encryption in use today is at risk",
+  "slides": [
+   [
+    "Three US security agencies warned on Wednesday that new discoveries \"impact the security of some cryptography currently in use.\" They did not say what the discoveries were.",
+    "The joint statement came from the NSA, the Cybersecurity and Infrastructure Security Agency and the White House's Office of the National Cyber Director."
+   ],
+   [
+    "The agencies stopped short of an alarm. The advances \"do not present an immediate and widespread threat,\" they said, but industry and government must \"expeditiously upgrade our digital infrastructure.\"",
+    "Cloudflare, which carries a large share of the world's web traffic, moved the next day. It now plans to be fully post-quantum by <b>2027</b>, two years earlier than planned, and cited both the statement and \"AI-accelerated research\". The company began its post-quantum work in 2016, when the reason was quantum computers. \"AI-accelerated research has given us a second reason, and a reason to move faster,\" it wrote.",
+    "The reason to hurry is stored data. \"Someone can record encrypted traffic today and store it until they find a way to break it,\" Cloudflare wrote. That is why it upgraded encryption first: since 2022, its connections with visitors have been post-quantum by default, and <b>73%</b> of human traffic now is."
+   ],
+   [
+    "Certificates, which prove a website is genuine, are the harder part. Breaking one later does not expose past conversations, but every certificate must be replaced before anyone can break it, and \"replacing all systems across the Internet could take years.\"",
+    "Cloudflare will issue its first post-quantum certificates, in a new format called Merkle Tree Certificates, in early 2027, free of charge. By mid-2027 its systems will support post-quantum TLS, SSH and JWT tokens, and by year's end its critical vendors must protect its data the same way.",
+    "Customers do not have to wait for that. Traffic between their visitors and Cloudflare is already protected, the company said, even before their own servers are upgraded."
+   ]
+  ],
+  "why": "When the agencies that set US security standards say some encryption is weaker than thought, everyone holding sensitive data has to check what they use."
+ }
+]

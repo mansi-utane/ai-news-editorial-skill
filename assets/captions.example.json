@@ -1,0 +1,26 @@
+{
+ "date": "4 December 2026",
+ "posts": [
+  {
+   "name": "Nvidia",
+   "text": "Jensen Huang faced senators for 3½ hours, his first public testimony since his ouster and return at Nvidia. Sen. Ruben Gallego: \"You sold out your country.\"\n\nOn China, Huang said Nvidia vets buyers but loses track once chips are installed.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "alt": [
+    "Senators press Jensen Huang on where Nvidia's chips end up. Photo of Huang: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons.",
+    "Sen. McCormick: Nvidia revenue billed to Singapore rose from $2B to $23B. Huang: \"Knowing the end users is a very complicated problem.\"",
+    "Megaspeed, a satellite trained on Nvidia chips, Huang's admission of mistakes, and Sen. Gallego: \"You sold out your country.\"",
+    "Sen. Warren plans a criminal referral; Lutnick testifies 17 December; Nvidia's board opens an independent inquiry."
+   ]
+  },
+  {
+   "name": "Encryption",
+   "text": "Three US agencies say some encryption in use today is weaker than thought. They won't say what they found.\n\nCloudflare isn't waiting. It now plans to be fully post-quantum by 2027, and says AI-speeded research is the new reason to hurry.",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "alt": [
+    "NSA, CISA and the White House cyber office warn new discoveries affect some encryption in use today. Cloudflare logo.",
+    "The agencies see no immediate threat. Cloudflare moves its full post-quantum deadline to 2027; 73% of human traffic already covered.",
+    "Certificates are the harder part. Cloudflare's free Merkle Tree Certificates arrive in early 2027."
+   ]
+  }
+ ]
+}
